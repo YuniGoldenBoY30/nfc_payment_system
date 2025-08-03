@@ -1,0 +1,5 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "/home/ubuntu/nfc_payment_system/src/main.py", line 7, in <module>
+    from flask_cors import CORS
+ModuleNotFoundError: No module named 'flask_cors'

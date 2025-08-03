@@ -1,0 +1,29 @@
+nohup: ignoring input
+ * Serving Flask app 'main'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://169.254.0.21:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 113-418-548
+127.0.0.1 - - [03/Aug/2025 12:24:30] "GET /api/health HTTP/1.1" 200 -
+ * Detected change in '/home/ubuntu/nfc_payment_system/src/main.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 113-418-548
+ * Detected change in '/home/ubuntu/nfc_payment_system/src/routes/nfc.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 113-418-548
+127.0.0.1 - - [03/Aug/2025 12:27:23] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:27:57] "[36mGET / HTTP/1.1[0m" 304 -
+127.0.0.1 - - [03/Aug/2025 12:27:57] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:27:57] "GET /api/auth/verify-token HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:27:57] "GET /api/transactions?limit=10 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:27:57] "GET /api/cards HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:27:57] "GET /api/user/referral-stats HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:28:29] "GET /api/nfc/merchant/history HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:28:36] "GET /api/payments/supported-methods/crypto_com HTTP/1.1" 200 -

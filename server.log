@@ -1,0 +1,31 @@
+nohup: ignoring input
+ * Serving Flask app 'main'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://169.254.0.21:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 214-526-137
+127.0.0.1 - - [03/Aug/2025 11:50:28] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 11:53:36] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 11:53:36] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 11:53:36] "GET /favicon.ico HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:19:03] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Aug/2025 12:19:03] "GET /api/cards HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:19:03] "GET /api/user/referral-stats HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:19:03] "GET /api/transactions?limit=10 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2025 12:19:39] "[35m[1mPOST /api/cards HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Aug/2025 12:19:39] "GET /api/cards HTTP/1.1" 200 -
+ * Detected change in '/home/ubuntu/nfc_payment_system/src/main.py', reloading
+ * Restarting with stat
+Traceback (most recent call last):
+  File "/home/ubuntu/nfc_payment_system/src/main.py", line 13, in <module>
+    from src.routes.payments import payments_bp
+  File "/home/ubuntu/nfc_payment_system/src/routes/payments.py", line 6, in <module>
+    from src.services.payment_gateway import payment_processor
+  File "/home/ubuntu/nfc_payment_system/src/services/payment_gateway.py", line 6, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
